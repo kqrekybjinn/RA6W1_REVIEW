@@ -1,0 +1,12 @@
+secrets/
+*_config.h
+setup_key.h
+sb_root.h
+.env*
+__pycache__/
+Debug/
+*.elf
+*.bin
+*.img
+*.log
+*.csv
